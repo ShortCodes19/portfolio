@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hassan Ali — Portfolio
 
-## Getting Started
+A personal portfolio website for **Hassan Ali**, a web developer focused on building fast, clean experiences with React and the Next.js ecosystem. The site introduces Hassan, highlights selected projects, and makes it easy to get in touch.
 
-First, run the development server:
+## Features
+
+- Responsive single-page layout with Hero, Projects, About, and Contact sections
+- Animated page entrance, scroll reveals, and scrolling tech marquee
+- Project cards with previews, summaries, and technology tags
+- Contact links for email, LinkedIn, and GitHub
+- Built with the Next.js App Router and Tailwind CSS
+
+## Tech stack
+
+- [Next.js](https://nextjs.org/) 16
+- [React](https://react.dev/) 19
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/) 4
+- [Motion](https://motion.dev/) for animation
+- [Lucide React](https://lucide.dev/) for icons
+
+## Run locally
+
+### Requirements
+
+- Node.js (LTS recommended)
+- npm
+
+### Setup
 
 ```bash
+git clone https://github.com/ShortCodes19/portfolio.git
+cd portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site. The development server reloads as you edit files.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build locally |
+| `npm run lint` | Run ESLint |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+src/
+  app/             Next.js page, layout, global styles, and icons
+  components/      Navigation, animations, marquee, loader, and visuals
+  constants/       Project and contact content
+public/            Project preview images and other static assets
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Personalize the content
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Update project names, descriptions, links, and technologies in `src/constants/data.ts`.
+- Update the introduction, biography, and section content in `src/app/page.tsx`.
+- Replace the preview images in `public/` and update their paths in the project data.
+- Adjust site-wide styles in `src/app/globals.css` and page metadata in `src/app/layout.tsx`.
 
-## Deploy on Vercel
+## Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This is a Next.js app and can be deployed to [Vercel](https://vercel.com/): import the repository, keep the default Next.js build settings, and deploy. You can also deploy it to another platform that supports Next.js.

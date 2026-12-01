@@ -2,7 +2,7 @@
 
 My personal portfolio website, built to show my work as a web developer. It's a single-page, fully responsive site with a dark theme, a grid-lines hero, and smooth animations.
 
-**Live site:** [YOUR-PORTFOLIO-LINK.vercel.app](https://YOUR-PORTFOLIO-LINK.vercel.app)
+**Live site:** [YOUR-PORTFOLIO-LINK.vercel.app](https://portfolio-hassan-chi.vercel.app/)
 
 ## Sections
 

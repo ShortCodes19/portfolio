@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portfolio-hassan-chi.vercel.app/"),
   title: "Hassan Ali | Web Developer",
   description:
     "Portfolio of Hassan Ali, a web developer building fast, clean websites with React, Next.js, TypeScript and Tailwind CSS.",

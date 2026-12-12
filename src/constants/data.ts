@@ -26,6 +26,15 @@ export const projects = [
     link: "https://git-hub-user-search-app-virid.vercel.app/",
     preview: "/profile-finder.png",
   },
+  {
+    id: 4,
+    name: "Arbabians Cafe",
+    description:
+      "Full-stack cafe website where customers browse the menu, search, and order for delivery. Includes an admin panel with live orders, menu management, customer feedback and dark mode.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
+    link: "https://arbabians-cafe-iota.vercel.app/",
+    preview: "/arbabians-cafe.jpg",
+  },
 ];
 
 export const contact = {

@@ -80,7 +80,7 @@ const Home = () => {
             {projects.map((item) => (
               <div
                 key={item.id}
-                className="bg-surface p-2 rounded-xl transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/20"
+                className="flex flex-col bg-surface p-2 rounded-xl transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/20"
               >
                 <a
                   href={item.link}
@@ -103,9 +103,11 @@ const Home = () => {
 
                 <p>{item.name}</p>
 
-                <p className="text-sm text-muted">{item.description}</p>
+                <p className="line-clamp-3 text-sm text-muted">
+                  {item.description}
+                </p>
 
-                <div className="mt-2 flex flex-wrap gap-2">
+                <div className="mt-auto flex flex-wrap gap-2 pt-3">
                   {item.tech.map((techItem) => (
                     <span
                       key={techItem}
@@ -131,11 +133,6 @@ const Home = () => {
           <div className="mx-auto max-w-6xl px-6 py-24">
             <div className="grid items-center gap-12 md:grid-cols-2">
               <div>
-                {/* <img
-                  src="/about-photo.jpg"
-                  alt="Hassan Ali"
-                  className="aspect-square w-full rounded-2xl object-cover ring-1 ring-grid"
-                /> */}
                 <AboutVisual />
               </div>
               <div>
